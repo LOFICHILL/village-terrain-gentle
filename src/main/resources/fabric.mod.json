@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "villageterrain",
+  "version": "${version}",
+  "name": "Village Terrain Gentle",
+  "description": "Shapes terrain around village buildings into supported, gently sloping ground without moving village structures.",
+  "authors": ["OpenAI"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.villageterrain.VillageTerrainGentle"
+    ]
+  },
+  "mixins": [
+    "villageterrain.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
